@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Parnim Gupta - Resume</title>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet"/>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --teal: #007b7f;
+      --teal-dark: #005f63;
+      --teal-light: #e0f4f4;
+      --text: #1a1a1a;
+      --muted: #444;
+      --border: #ccc;
+    }
+
+    body {
+      font-family: 'Source Sans 3', sans-serif;
+      background: #f2f2f2;
+      display: flex;
+      justify-content: center;
+      padding: 30px 10px;
+      color: var(--text);
+    }
+
+    .resume {
+      background: #fff;
+      width: 750px;
+      padding: 30px 35px;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+    }
+
+    /* ── HEADER ── */
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 14px;
+    }
+
+    .header-left h1 {
+      font-family: 'Merriweather', serif;
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--text);
+    }
+
+    .header-left .contact-line {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 4px;
+      line-height: 1.7;
+    }
+
+    .header-left .contact-line span {
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .header-left .contact-line a {
+      color: var(--teal);
+      text-decoration: none;
+    }
+
+    .photo {
+      width: 90px;
+      height: 110px;
+      object-fit: cover;
+      border: 2px solid var(--teal);
+    }
+
+    /* ── SECTION HEADER ── */
+    .section-header {
+      background: var(--teal);
+      color: #fff;
+      text-align: center;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 6px 0;
+      margin: 16px 0 10px;
+    }
+
+    /* ── OBJECTIVE ── */
+    .objective p {
+      font-size: 13px;
+      line-height: 1.7;
+      color: var(--muted);
+    }
+
+    /* ── TABLE ── */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+
+    thead tr {
+      background: var(--teal-light);
+    }
+
+    thead th {
+      padding: 7px 10px;
+      font-weight: 700;
+      color: var(--teal-dark);
+      text-align: left;
+      border: 1px solid var(--border);
+      font-size: 12.5px;
+    }
+
+    tbody td {
+      padding: 7px 10px;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      vertical-align: middle;
+    }
+
+    tbody tr:nth-child(even) td {
+      background: #fafafa;
+    }
+
+    /* ── BULLET SECTIONS ── */
+    .bullet-section ul {
+      list-style: disc;
+      padding-left: 20px;
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.85;
+    }
+
+    /* ── PERSONAL DETAILS ── */
+    .personal-grid {
+      display: grid;
+      grid-template-columns: 160px 1fr;
+      row-gap: 5px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .personal-grid .label {
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .personal-grid .label::after {
+      content: " :";
+    }
+
+    /* ── SIGNATURE ROW ── */
+    .signature-row {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 24px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .signature-row .right {
+      text-align: right;
+      font-weight: 600;
+      color: var(--text);
+    }
+  </style>
+</head>
+<body>
+<div class="resume">
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="header-left">
+      <h1>Parnim Gupta</h1>
+      <div class="contact-line">
+        <span>Email id:</span> parnimgupta@gmail.com<br>
+        <span>Mobile No:</span> 7898XXXXXX<br>
+        <span>Address:</span> Devendra Nagar, Raipur<br>
+        <span>LinkedIn:</span> <a href="https://www.linkedin.com/in/parnimgupta?utm_source=share_via&utm_content=profile&utm_medium=member_android">View Profile</a>
+      </div>
+    </div>
+    
+    <div style="width:90px;height:110px;border:2px solid var(--teal);background:var(--teal-light);display:flex;align-items:center;justify-content:center;font-size:11px;color:var(--teal);text-align:center;font-weight:600;">
+      <img src="myphoto.jpeg" class="photo" alt= "Parnim Gupta">
+    </div>
+  </div>
+
+  <!-- CAREER OBJECTIVE -->
+  <div class="section-header">Career Objective</div>
+  <div class="objective">
+    <p>Motivated and detail-oriented BBA student specializing in Digital Business and Entrepreneurship, aspiring to build a strong career in finance. Eager to apply analytical skills, financial knowledge, and business acumen while gaining corporate exposure to contribute effectively to organizational growth.</p>
+  </div>
+
+  <!-- ACADEMIC QUALIFICATION -->
+  <div class="section-header">Academic Qualification</div>
+  <table>
+    <thead>
+      <tr>
+        <th>Qualification</th>
+        <th>Institution</th>
+        <th>Board / University</th>
+        <th>Stream</th>
+        <th>Score</th>
+        <th>Year</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>BBA (Digital Business and Entrepreneurship)</td>
+        <td>Indian Institute of Management, Bangalore</td>
+        <td>IIM Bangalore</td>
+        <td>Business Administration</td>
+        <td>Pursuing</td>
+        <td>2025</td>
+      </tr>
+      <tr>
+        <td>Class XII</td>
+        <td>Holy Cross Senior Secondary School, Kapa</td>
+        <td>CBSE</td>
+        <td>Commerce with Mathematics</td>
+        <td>89%</td>
+        <td>2024</td>
+      </tr>
+      <tr>
+        <td>Class X</td>
+        <td>Holy Cross Senior Secondary School, Kapa</td>
+        <td>CBSE</td>
+        <td>General</td>
+        <td>92%</td>
+        <td>2022</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- PROFESSIONAL SKILLS -->
+  <div class="section-header">Professional Skills</div>
+  <div class="bullet-section">
+    <ul>
+      <li>Microsoft Office Suite (Word, Excel, PowerPoint)</li>
+      <li>Financial Modelling and Valuation (Basic)</li>
+      <li>Data Analysis (Excel-based)</li>
+      <li>Creative Writing</li>
+      <li>Communication and Presentation Skills</li>
+    </ul>
+  </div>
+
+  <!-- STRENGTHS -->
+  <div class="section-header">Strengths</div>
+  <div class="bullet-section">
+    <ul>
+      <li>Quick Learner with adaptability to new environments</li>
+      <li>Strong Observation and Analytical Skills</li>
+      <li>Leadership and Team Coordination</li>
+      <li>Problem-Solving Mindset</li>
+    </ul>
+  </div>
+
+  <!-- ACADEMIC / PRACTICAL EXPOSURE -->
+  <div class="section-header">Academic / Practical Exposure</div>
+  <div class="bullet-section">
+    <ul>
+      <li>Gained foundational knowledge in business management, finance, and entrepreneurship through coursework</li>
+      <li>Developed understanding of digital business models and market trends</li>
+      <li>Hands-on practice with Excel for data handling and basic financial analysis</li>
+    </ul>
+  </div>
+
+  <!-- LANGUAGES -->
+  <div class="section-header">Languages Known</div>
+  <div class="bullet-section">
+    <ul>
+      <li>English (Fluent)</li>
+      <li>Hindi (Native)</li>
+    </ul>
+  </div>
+
+  <!-- PERSONAL DETAILS -->
+  <div class="section-header">Personal Details</div>
+  <div class="personal-grid">
+    <div class="label">Hobbies</div>
+    <div>Reading Books (Finance, Self-development, and Fiction), Swimming, Baking</div>
+    <div class="label">Additional Info</div>
+    <div>Keen interest in financial markets and corporate finance. Actively working on building industry-relevant skills. Open to internships and entry-level opportunities in finance and business domains.</div>
+  </div>
+
+  <!-- SIGNATURE ROW -->
+  <div class="signature-row">
+    <div>
+      <div>Place: Raipur</div>
+      <div>Date:22 March 2025</div>
+    </div>
+    <div class="right">Parnim Gupta</div>
+  </div>
+
+</div>
+</body>
+</html>s
